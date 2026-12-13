@@ -1,0 +1,12 @@
+{
+  "name": "nsfw-guard-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning index.js",
+    "check": "node --disable-warning=ExperimentalWarning index.js --check"
+  }
+}
